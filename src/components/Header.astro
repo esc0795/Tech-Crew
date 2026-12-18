@@ -14,11 +14,18 @@
       rel="noopener noreferrer"
       class="whatsapp-btn"
       aria-label="Iniciar chat por WhatsApp"
+      title="Chat por WhatsApp"
     >
-      <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.699c.97.527 1.834.78 2.796.78 3.184 0 5.77-2.587 5.77-5.766.001-3.187-2.575-5.77-5.77-5.77zm0 10.457c-.854 0-1.636-.237-2.316-.649l-.166-.1-1.581.415.422-1.541-.109-.174c-.452-.721-.69-1.564-.69-2.428 0-2.493 2.029-4.521 4.523-4.521 2.494 0 4.524 2.028 4.525 4.521 0 2.495-2.03 4.524-4.524 4.524zM12 2C6.477 2 2 6.477 2 12c0 1.891.524 3.662 1.438 5.18L2 22l4.975-1.305A9.957 9.957 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/>
+      <svg
+        class="whatsapp-icon"
+        viewBox="0 0 24 24"
+        fill="currentColor"
+        aria-hidden="true"
+      >
+        <path
+          d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.41a8.17 8.17 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.44 0-2.85-.38-4.09-1.11l-.29-.17-3.12.82.83-3.04-.19-.31a8.163 8.163 0 0 1-1.25-4.37c0-4.54 3.69-8.24 8.24-8.24zm4.52 11.66c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.12.17 1.77 2.71 4.3 3.8.6.26 1.07.42 1.44.54.61.19 1.16.17 1.6.1.49-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.07-.12-.22-.19-.47-.31z"
+        ></path>
       </svg>
-      <span class="whatsapp-text">Chat por WhatsApp</span>
     </a>
   </div>
 </header>
@@ -78,7 +85,7 @@
     filter: drop-shadow(0px 0px 25px rgba(241, 205, 0, 0.8)) drop-shadow(0px 6px 16px rgba(0, 0, 0, 0.9));
   }
 
-  /* ---------- ZONA DERECHA: BOTÓN CHAT POR WHATSAPP ---------- */
+  /* ---------- ZONA DERECHA: ICONO DE WHATSAPP ---------- */
   .header-right {
     display: flex;
     align-items: center;
@@ -92,62 +99,63 @@
     position: relative;
     display: inline-flex;
     align-items: center;
-    gap: 0.65rem;
-    background: rgba(0, 0, 0, 0.4);
-    border: 1.5px solid #f1cd00;
-    padding: 0.65rem 1.6rem;
-    font-size: 1rem;
-    border-radius: 50px;
-    color: #f1cd00;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+    border: 1.5px solid rgba(134, 239, 172, 0.55);
+    color: #ffffff;
     cursor: pointer;
-    transition: all 0.4s ease;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 1px;
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
     overflow: hidden;
-    backdrop-filter: blur(6px);
     box-shadow:
-      0 0 10px rgba(241, 205, 0, 0.2),
-      inset 0 0 10px rgba(241, 205, 0, 0.08);
+      0 0 14px rgba(37, 211, 102, 0.42),
+      0 4px 12px rgba(0, 0, 0, 0.45),
+      inset 0 1px 1px rgba(255, 255, 255, 0.35);
     text-decoration: none;
   }
 
   .whatsapp-icon {
-    width: 20px;
-    height: 20px;
+    width: 26px;
+    height: 26px;
     fill: currentColor;
     flex-shrink: 0;
+    position: relative;
+    z-index: 1;
     transition: transform 0.3s ease;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.25));
   }
 
   .whatsapp-btn::after {
     content: "";
     position: absolute;
     top: 0;
-    left: -100%;
-    width: 50%;
+    left: -120%;
+    width: 65%;
     height: 100%;
     background: linear-gradient(
       to right,
       transparent,
-      rgba(255, 255, 255, 0.3),
+      rgba(255, 255, 255, 0.4),
       transparent
     );
     transform: skewX(-20deg);
-    transition: left 0.6s ease;
+    transition: left 0.55s ease;
   }
 
   .whatsapp-btn:hover {
-    background-color: #f1cd00;
-    color: #000;
+    background: linear-gradient(135deg, #2ee573 0%, #16a34a 100%);
+    border-color: #86efac;
     box-shadow:
-      0 0 18px rgba(241, 205, 0, 0.6),
-      0 0 35px rgba(241, 205, 0, 0.4);
-    transform: translateY(-2px);
+      0 0 22px rgba(37, 211, 102, 0.75),
+      0 0 40px rgba(37, 211, 102, 0.35);
+    transform: translateY(-2px) scale(1.07);
   }
 
   .whatsapp-btn:hover .whatsapp-icon {
-    transform: scale(1.15);
+    transform: scale(1.1);
   }
 
   .whatsapp-btn:hover::after {
@@ -171,14 +179,13 @@
     }
 
     .whatsapp-btn {
-      padding: 0.5rem 1.1rem;
-      font-size: 0.85rem;
-      gap: 0.45rem;
+      width: 42px;
+      height: 42px;
     }
 
     .whatsapp-icon {
-      width: 17px;
-      height: 17px;
+      width: 23px;
+      height: 23px;
     }
   }
 
@@ -199,14 +206,13 @@
     }
 
     .whatsapp-btn {
-      padding: 0.45rem 0.85rem;
-      font-size: 0.78rem;
-      letter-spacing: 0.5px;
+      width: 38px;
+      height: 38px;
     }
 
     .whatsapp-icon {
-      width: 15px;
-      height: 15px;
+      width: 21px;
+      height: 21px;
     }
   }
 </style>

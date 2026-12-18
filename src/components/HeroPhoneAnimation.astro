@@ -1,0 +1,1129 @@
+---
+// Minimalist 3D floating smartphone animation with sequential glowing green chat bubbles
+// and smooth three-dot typing indicator in a clean modern SaaS dark UI style.
+---
+
+<div
+  class="phone-stage"
+  role="img"
+  aria-label="Animación 3D de smartphone flotando con burbujas de chat verdes brillantes e indicador de escritura"
+>
+  <!-- Ambient dark tech glow & subtle concentric ring behind phone -->
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <div class="ambient-ring" aria-hidden="true"></div>
+
+  <!-- 3D Floating Smartphone Wrapper -->
+  <div class="phone-float">
+    <div class="phone-3d">
+      <!-- 3D Depth / Metallic Rim Layer -->
+      <div class="phone-chassis-back" aria-hidden="true"></div>
+      <div class="phone-side-btn phone-btn-power" aria-hidden="true"></div>
+      <div class="phone-side-btn phone-btn-vol-up" aria-hidden="true"></div>
+      <div class="phone-side-btn phone-btn-vol-down" aria-hidden="true"></div>
+
+      <!-- Main Phone Body with Neon Rim Lighting -->
+      <div class="phone-body">
+        <div class="neon-rim" aria-hidden="true"></div>
+
+        <!-- OLED Display Screen -->
+        <div class="phone-screen">
+          <!-- Subtle OLED glass specular sheen -->
+          <div class="screen-reflection" aria-hidden="true"></div>
+
+          <!-- Top Status Bar + Dynamic Island -->
+          <div class="status-bar" aria-hidden="true">
+            <span class="status-time">9:41</span>
+            <div class="dynamic-island">
+              <span class="island-camera"></span>
+            </div>
+            <div class="status-icons">
+              <svg viewBox="0 0 18 12" fill="currentColor" class="sys-icon">
+                <rect x="0" y="7" width="3" height="5" rx="1"></rect>
+                <rect x="4.5" y="5" width="3" height="7" rx="1"></rect>
+                <rect x="9" y="2.5" width="3" height="9.5" rx="1"></rect>
+                <rect x="13.5" y="0" width="3" height="12" rx="1"></rect>
+              </svg>
+              <svg viewBox="0 0 22 12" fill="none" class="sys-battery">
+                <rect
+                  x="0.75"
+                  y="1"
+                  width="18"
+                  height="10"
+                  rx="2.5"
+                  stroke="currentColor"
+                  stroke-width="1.3"
+                  stroke-opacity="0.75"
+                ></rect>
+                <rect
+                  x="2.5"
+                  y="2.75"
+                  width="13.5"
+                  height="6.5"
+                  rx="1.2"
+                  fill="#00e676"
+                ></rect>
+                <path
+                  d="M20.2 4.2V7.8"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  stroke-linecap="round"
+                  stroke-opacity="0.75"
+                ></path>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Clean Modern SaaS Chat App Header -->
+          <div class="chat-app-header" aria-hidden="true">
+            <div class="chat-avatar">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="chat-wa-mini">
+                <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.41a8.17 8.17 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.44 0-2.85-.38-4.09-1.11l-.29-.17-3.12.82.83-3.04-.19-.31a8.163 8.163 0 0 1-1.25-4.37c0-4.54 3.69-8.24 8.24-8.24zm4.52 11.66c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.12.17 1.77 2.71 4.3 3.8.6.26 1.07.42 1.44.54.61.19 1.16.17 1.6.1.49-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.07-.12-.22-.19-.47-.31z"></path>
+              </svg>
+              <span class="online-dot"></span>
+            </div>
+            <div class="chat-header-meta">
+              <div class="chat-title">Tech Crew AI</div>
+              <div class="chat-status">En línea · Ventas 24/7</div>
+            </div>
+            <div class="chat-pill-live">LIVE</div>
+          </div>
+
+          <!-- Sequential Glowing Green Chat Feed -->
+          <div class="chat-feed" id="hero-chat-feed" aria-hidden="true">
+            <!-- Bubble 1 -->
+            <div class="chat-bubble bubble-in" data-bubble="1">
+              <p class="bubble-text">¡Hola! Bienvenido a tu tienda digital.</p>
+              <span class="bubble-meta">
+                <span>14:02</span>
+              </span>
+            </div>
+
+            <!-- Bubble 2 -->
+            <div class="chat-bubble bubble-out" data-bubble="2">
+              <p class="bubble-text">
+                Quiero confirmar la compra del articulo indicado
+              </p>
+              <span class="bubble-meta">
+                <span>14:02</span>
+                <svg class="double-check" viewBox="0 0 16 10" fill="none">
+                  <path
+                    d="M1.5 5.3L4.2 8L9.5 2.2M6 5.3L8.7 8L14.5 2.2"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </span>
+            </div>
+
+            <!-- Bubble 3 -->
+            <div class="chat-bubble bubble-in" data-bubble="3">
+              <p class="bubble-text">
+                Stock verificado. Tu pedido está listo para pagar.
+              </p>
+              <span class="bubble-meta">
+                <span>14:02</span>
+              </span>
+            </div>
+
+            <!-- Bubble 4: Glowing Confirmation Card Bubble -->
+            <div class="chat-bubble bubble-card" data-bubble="4">
+              <div class="bubble-card-row">
+                <span class="bubble-card-check">✓</span>
+                <div class="bubble-card-info">
+                  <span class="bubble-card-title">Pedido confirmado</span>
+                  <span class="bubble-card-sub">
+                    Cierre automático · 0 fricción
+                  </span>
+                </div>
+              </div>
+              <div class="bubble-card-bar">
+                <span class="bubble-card-fill"></span>
+              </div>
+            </div>
+
+            <!-- Smooth Typing Indicator (Three Bouncing Dots) -->
+            <div class="typing-bubble" id="hero-typing-indicator">
+              <span class="typing-dot"></span>
+              <span class="typing-dot"></span>
+              <span class="typing-dot"></span>
+            </div>
+          </div>
+
+          <!-- Minimalist SaaS Chat Composer Bar -->
+          <div class="chat-composer" aria-hidden="true">
+            <div class="composer-input">
+              <span class="composer-line"></span>
+              <span class="composer-cursor"></span>
+            </div>
+            <div class="composer-send">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Bottom Home Indicator -->
+          <div class="home-indicator" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Soft Floating Floor Shadow -->
+  <div class="phone-shadow" aria-hidden="true"></div>
+</div>
+
+<style>
+  .phone-stage {
+    position: relative;
+    width: 100%;
+    max-width: 380px;
+    height: 580px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 1400px;
+    user-select: none;
+  }
+
+  /* Subtle dark tech radial aura behind the phone */
+  .ambient-glow {
+    position: absolute;
+    width: 340px;
+    height: 460px;
+    border-radius: 50%;
+    background: radial-gradient(
+      circle at 50% 45%,
+      rgba(0, 230, 118, 0.2) 0%,
+      rgba(16, 185, 129, 0.09) 38%,
+      rgba(0, 0, 0, 0) 72%
+    );
+    filter: blur(28px);
+    animation: ambientPulse 6s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .ambient-ring {
+    position: absolute;
+    width: 330px;
+    height: 330px;
+    border-radius: 50%;
+    border: 1px solid rgba(0, 230, 118, 0.14);
+    box-shadow:
+      0 0 35px rgba(0, 230, 118, 0.08),
+      inset 0 0 35px rgba(0, 230, 118, 0.06);
+    transform: rotateX(72deg) translateY(155px);
+    animation: ringPulse 6s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* Smooth floating levitation */
+  .phone-float {
+    position: relative;
+    z-index: 2;
+    transform-style: preserve-3d;
+    animation: phoneFloat 6s ease-in-out infinite;
+  }
+
+  .phone-3d {
+    position: relative;
+    width: 268px;
+    height: 538px;
+    transform-style: preserve-3d;
+    transform: rotateY(-14deg) rotateX(6deg) rotateZ(-1.5deg);
+    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .phone-stage:hover .phone-3d {
+    transform: rotateY(-4deg) rotateX(2deg) rotateZ(0deg) scale(1.025);
+  }
+
+  /* 3D Rear Chassis Depth Layer */
+  .phone-chassis-back {
+    position: absolute;
+    inset: 0;
+    border-radius: 44px;
+    background: linear-gradient(
+      145deg,
+      rgba(0, 230, 118, 0.5) 0%,
+      #141a1e 28%,
+      #090c0e 68%,
+      rgba(0, 230, 118, 0.42) 100%
+    );
+    transform: translateZ(-12px) translateX(6px) translateY(3px);
+    box-shadow:
+      8px 18px 45px rgba(0, 0, 0, 0.85),
+      0 0 28px rgba(0, 230, 118, 0.22);
+    border: 1px solid rgba(0, 230, 118, 0.28);
+  }
+
+  /* Hardware Side Buttons */
+  .phone-side-btn {
+    position: absolute;
+    background: linear-gradient(180deg, #273238, #141a1d);
+    border-radius: 3px;
+    box-shadow: 0 0 8px rgba(0, 230, 118, 0.25);
+    transform: translateZ(-4px);
+  }
+
+  .phone-btn-power {
+    right: -4px;
+    top: 132px;
+    width: 4px;
+    height: 62px;
+    background: linear-gradient(
+      180deg,
+      rgba(0, 230, 118, 0.7),
+      #1b2528 50%,
+      rgba(0, 230, 118, 0.45)
+    );
+  }
+
+  .phone-btn-vol-up {
+    left: -3px;
+    top: 112px;
+    width: 3px;
+    height: 36px;
+  }
+
+  .phone-btn-vol-down {
+    left: -3px;
+    top: 158px;
+    width: 3px;
+    height: 36px;
+  }
+
+  /* Main Sleek Titanium/Obsidian Smartphone Body */
+  .phone-body {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 44px;
+    padding: 9px;
+    box-sizing: border-box;
+    background: linear-gradient(
+      145deg,
+      #1e272b 0%,
+      #0c1013 42%,
+      #080a0c 72%,
+      #192327 100%
+    );
+    box-shadow:
+      inset 0 0 0 1.5px rgba(255, 255, 255, 0.14),
+      inset 0 0 16px rgba(0, 230, 118, 0.14),
+      0 25px 55px rgba(0, 0, 0, 0.85),
+      0 0 32px rgba(0, 230, 118, 0.18);
+    overflow: hidden;
+  }
+
+  /* Subtle Animated Neon Rim Lighting */
+  .neon-rim {
+    position: absolute;
+    inset: 0;
+    border-radius: 44px;
+    padding: 1.5px;
+    background: linear-gradient(
+      135deg,
+      rgba(0, 230, 118, 0.92) 0%,
+      rgba(37, 211, 102, 0.22) 26%,
+      rgba(255, 255, 255, 0.08) 50%,
+      rgba(0, 230, 118, 0.18) 74%,
+      rgba(0, 230, 118, 0.85) 100%
+    );
+    -webkit-mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+    animation: rimBreath 5s ease-in-out infinite;
+    z-index: 4;
+  }
+
+  /* Deep OLED Dark Tech Screen */
+  .phone-screen {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 36px;
+    background:
+      radial-gradient(
+        circle at 80% 18%,
+        rgba(0, 230, 118, 0.12) 0%,
+        transparent 48%
+      ),
+      radial-gradient(
+        circle at 18% 82%,
+        rgba(16, 185, 129, 0.1) 0%,
+        transparent 52%
+      ),
+      linear-gradient(180deg, #070b0f 0%, #05080b 55%, #070d11 100%);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 12px 13px 10px 13px;
+    box-sizing: border-box;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    font-family:
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      sans-serif;
+  }
+
+  /* Subtle Glass Reflection Sheen */
+  .screen-reflection {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      122deg,
+      rgba(255, 255, 255, 0.075) 0%,
+      rgba(255, 255, 255, 0.02) 26%,
+      transparent 44%,
+      transparent 78%,
+      rgba(0, 230, 118, 0.04) 100%
+    );
+    pointer-events: none;
+    z-index: 5;
+  }
+
+  /* Status Bar & Dynamic Island */
+  .status-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2px 6px 10px 6px;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    position: relative;
+    z-index: 3;
+  }
+
+  .dynamic-island {
+    width: 72px;
+    height: 20px;
+    background: #020304;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 7px;
+    box-sizing: border-box;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.9);
+  }
+
+  .island-camera {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #2dd4bf, #0b1920 65%, #000);
+    box-shadow: 0 0 4px rgba(0, 230, 118, 0.35);
+  }
+
+  .status-icons {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .sys-icon {
+    width: 13px;
+    height: 9px;
+  }
+
+  .sys-battery {
+    width: 18px;
+    height: 10px;
+  }
+
+  /* Modern SaaS Chat Header */
+  .chat-app-header {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 10px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(0, 230, 118, 0.18);
+    backdrop-filter: blur(10px);
+    margin-bottom: 14px;
+    position: relative;
+    z-index: 3;
+  }
+
+  .chat-avatar {
+    position: relative;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #25d366 0%, #00b862 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #03150b;
+    box-shadow: 0 0 14px rgba(37, 211, 102, 0.55);
+    flex-shrink: 0;
+  }
+
+  .chat-wa-mini {
+    width: 18px;
+    height: 18px;
+  }
+
+  .online-dot {
+    position: absolute;
+    right: -1px;
+    bottom: -1px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #00ff88;
+    border: 1.5px solid #070b0f;
+    box-shadow: 0 0 8px #00ff88;
+  }
+
+  .chat-header-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    text-align: left;
+    min-width: 0;
+  }
+
+  .chat-title {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #f4fff8;
+    letter-spacing: 0.2px;
+    line-height: 1.2;
+  }
+
+  .chat-status {
+    font-size: 0.62rem;
+    color: #4ade80;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+
+  .chat-pill-live {
+    margin-left: auto;
+    font-size: 0.54rem;
+    font-weight: 800;
+    letter-spacing: 0.9px;
+    color: #00ff88;
+    background: rgba(0, 230, 118, 0.14);
+    border: 1px solid rgba(0, 230, 118, 0.4);
+    border-radius: 999px;
+    padding: 3px 7px;
+    box-shadow: 0 0 10px rgba(0, 230, 118, 0.25);
+  }
+
+  /* Chat Feed Area */
+  .chat-feed {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 2px 2px;
+    overflow: hidden;
+    position: relative;
+    z-index: 3;
+    transition:
+      opacity 0.55s ease,
+      transform 0.55s ease;
+  }
+
+  .chat-feed.is-resetting {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  /* Glowing Green Chat Bubbles */
+  .chat-bubble {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    max-width: 86%;
+    padding: 9px 12px;
+    border-radius: 16px;
+    text-align: left;
+    position: relative;
+    will-change: transform, opacity;
+  }
+
+  .chat-bubble.is-visible {
+    display: flex;
+    animation: bubblePopIn 0.48s cubic-bezier(0.22, 1.28, 0.36, 1) forwards;
+  }
+
+  .bubble-in {
+    align-self: flex-start;
+    border-bottom-left-radius: 5px;
+    background: linear-gradient(
+      135deg,
+      rgba(0, 230, 118, 0.2) 0%,
+      rgba(16, 185, 129, 0.1) 100%
+    );
+    border: 1px solid rgba(0, 230, 118, 0.45);
+    box-shadow:
+      0 6px 18px rgba(0, 0, 0, 0.35),
+      0 0 16px rgba(0, 230, 118, 0.2),
+      inset 0 1px 0 rgba(167, 243, 208, 0.22);
+  }
+
+  .bubble-out {
+    align-self: flex-end;
+    border-bottom-right-radius: 5px;
+    background: linear-gradient(135deg, #00e676 0%, #10b981 100%);
+    border: 1px solid rgba(167, 243, 208, 0.65);
+    color: #03190d;
+    box-shadow:
+      0 6px 20px rgba(0, 230, 118, 0.38),
+      0 0 22px rgba(0, 230, 118, 0.28),
+      inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  }
+
+  .bubble-text {
+    margin: 0;
+    font-size: 0.72rem;
+    line-height: 1.38;
+    font-weight: 500;
+    color: #ecfdf5;
+    letter-spacing: 0.1px;
+  }
+
+  .bubble-out .bubble-text {
+    color: #031a0d;
+    font-weight: 700;
+  }
+
+  .bubble-meta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 3px;
+    font-size: 0.56rem;
+    color: rgba(167, 243, 208, 0.75);
+    align-self: flex-end;
+  }
+
+  .bubble-out .bubble-meta {
+    color: rgba(3, 26, 13, 0.72);
+    font-weight: 700;
+  }
+
+  .double-check {
+    width: 13px;
+    height: 9px;
+  }
+
+  /* Confirmation SaaS Card Bubble */
+  .bubble-card {
+    align-self: flex-start;
+    width: 90%;
+    max-width: 90%;
+    border-bottom-left-radius: 5px;
+    padding: 10px 12px;
+    background: linear-gradient(
+      135deg,
+      rgba(0, 230, 118, 0.24) 0%,
+      rgba(6, 78, 59, 0.38) 100%
+    );
+    border: 1px solid rgba(0, 255, 136, 0.58);
+    box-shadow:
+      0 8px 22px rgba(0, 0, 0, 0.42),
+      0 0 24px rgba(0, 230, 118, 0.3),
+      inset 0 1px 0 rgba(167, 243, 208, 0.3);
+  }
+
+  .bubble-card-row {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
+
+  .bubble-card-check {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #00e676;
+    color: #02140a;
+    font-size: 0.78rem;
+    font-weight: 900;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 12px rgba(0, 230, 118, 0.75);
+    flex-shrink: 0;
+  }
+
+  .bubble-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .bubble-card-title {
+    font-size: 0.74rem;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.2;
+  }
+
+  .bubble-card-sub {
+    font-size: 0.6rem;
+    color: #86efac;
+    line-height: 1.2;
+  }
+
+  .bubble-card-bar {
+    width: 100%;
+    height: 4px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+    margin-top: 6px;
+  }
+
+  .bubble-card-fill {
+    display: block;
+    height: 100%;
+    width: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #00e676, #86efac);
+    box-shadow: 0 0 10px #00e676;
+    transform-origin: left center;
+    animation: barSlideIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  /* Smooth Typing Indicator (Three Bouncing Dots) */
+  .typing-bubble {
+    display: none;
+    align-self: flex-start;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 10px 14px;
+    border-radius: 16px;
+    border-bottom-left-radius: 5px;
+    background: rgba(0, 230, 118, 0.13);
+    border: 1px solid rgba(0, 230, 118, 0.42);
+    box-shadow:
+      0 4px 16px rgba(0, 230, 118, 0.2),
+      inset 0 1px 0 rgba(167, 243, 208, 0.18);
+    will-change: transform, opacity;
+  }
+
+  .typing-bubble.is-visible {
+    display: inline-flex;
+    animation: typingAppear 0.32s cubic-bezier(0.22, 1.2, 0.36, 1) forwards;
+  }
+
+  .typing-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #00ff88;
+    box-shadow: 0 0 10px rgba(0, 255, 136, 0.9);
+    animation: dotBounce 1.15s ease-in-out infinite;
+  }
+
+  .typing-dot:nth-child(2) {
+    animation-delay: 0.18s;
+  }
+
+  .typing-dot:nth-child(3) {
+    animation-delay: 0.36s;
+  }
+
+  /* Minimalist Bottom Composer */
+  .chat-composer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-top: 8px;
+    margin-top: auto;
+    position: relative;
+    z-index: 3;
+  }
+
+  .composer-input {
+    flex: 1;
+    height: 32px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(0, 230, 118, 0.22);
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    gap: 5px;
+    box-sizing: border-box;
+  }
+
+  .composer-line {
+    width: 58%;
+    height: 4px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+  }
+
+  .composer-cursor {
+    width: 2px;
+    height: 12px;
+    border-radius: 2px;
+    background: #00e676;
+    box-shadow: 0 0 8px #00e676;
+    animation: cursorBlink 1.1s steps(1) infinite;
+  }
+
+  .composer-send {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #25d366 0%, #00c864 100%);
+    color: #03150b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 14px rgba(0, 230, 118, 0.55);
+    flex-shrink: 0;
+  }
+
+  .composer-send svg {
+    width: 14px;
+    height: 14px;
+    transform: translateX(-0.5px) translateY(0.5px);
+  }
+
+  .home-indicator {
+    width: 84px;
+    height: 4px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.25);
+    margin: 9px auto 0 auto;
+    position: relative;
+    z-index: 3;
+  }
+
+  /* Soft Floor Shadow Synced with Float */
+  .phone-shadow {
+    position: absolute;
+    bottom: 6px;
+    width: 200px;
+    height: 26px;
+    border-radius: 50%;
+    background: radial-gradient(
+      ellipse at center,
+      rgba(0, 230, 118, 0.28) 0%,
+      rgba(0, 0, 0, 0.72) 55%,
+      transparent 76%
+    );
+    filter: blur(10px);
+    animation: shadowBreath 6s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  /* Keyframes */
+  @keyframes phoneFloat {
+    0%,
+    100% {
+      transform: translateY(0px) rotateZ(0deg);
+    }
+    50% {
+      transform: translateY(-14px) rotateZ(0.8deg);
+    }
+  }
+
+  @keyframes shadowBreath {
+    0%,
+    100% {
+      transform: scale(1);
+      opacity: 0.88;
+    }
+    50% {
+      transform: scale(0.84);
+      opacity: 0.55;
+    }
+  }
+
+  @keyframes ambientPulse {
+    0%,
+    100% {
+      transform: scale(1);
+      opacity: 0.85;
+    }
+    50% {
+      transform: scale(1.08);
+      opacity: 1;
+    }
+  }
+
+  @keyframes ringPulse {
+    0%,
+    100% {
+      opacity: 0.55;
+      transform: rotateX(72deg) translateY(155px) scale(0.96);
+    }
+    50% {
+      opacity: 0.9;
+      transform: rotateX(72deg) translateY(155px) scale(1.04);
+    }
+  }
+
+  @keyframes rimBreath {
+    0%,
+    100% {
+      opacity: 0.85;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes bubblePopIn {
+    0% {
+      opacity: 0;
+      transform: translateY(14px) scale(0.88);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  @keyframes typingAppear {
+    0% {
+      opacity: 0;
+      transform: translateY(8px) scale(0.86);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  @keyframes dotBounce {
+    0%,
+    60%,
+    100% {
+      transform: translateY(0);
+      opacity: 0.5;
+    }
+    30% {
+      transform: translateY(-5px);
+      opacity: 1;
+    }
+  }
+
+  @keyframes barSlideIn {
+    0% {
+      transform: scaleX(0);
+    }
+    100% {
+      transform: scaleX(1);
+    }
+  }
+
+  @keyframes cursorBlink {
+    0%,
+    49% {
+      opacity: 1;
+    }
+    50%,
+    100% {
+      opacity: 0;
+    }
+  }
+
+  /* Responsive Scaling */
+  @media (max-width: 968px) {
+    .phone-stage {
+      height: 520px;
+      max-width: 340px;
+    }
+
+    .phone-3d {
+      width: 248px;
+      height: 498px;
+      transform: rotateY(-8deg) rotateX(4deg) rotateZ(-1deg);
+    }
+
+    .ambient-ring {
+      width: 290px;
+      height: 290px;
+      transform: rotateX(72deg) translateY(138px);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .phone-stage {
+      height: 470px;
+      max-width: 300px;
+    }
+
+    .phone-3d {
+      width: 230px;
+      height: 462px;
+      transform: rotateY(-5deg) rotateX(3deg);
+    }
+
+    .chat-app-header {
+      margin-bottom: 9px;
+      padding: 7px 9px;
+    }
+
+    .chat-feed {
+      gap: 7px;
+    }
+
+    .chat-bubble {
+      padding: 7px 10px;
+      border-radius: 14px;
+    }
+
+    .bubble-card {
+      padding: 8px 10px;
+    }
+
+    .bubble-text {
+      font-size: 0.66rem;
+      line-height: 1.32;
+    }
+
+    .typing-bubble {
+      padding: 8px 12px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .phone-float,
+    .phone-shadow,
+    .ambient-glow,
+    .ambient-ring,
+    .neon-rim,
+    .typing-dot,
+    .composer-cursor {
+      animation: none;
+    }
+
+    .chat-bubble {
+      display: flex;
+    }
+
+    .typing-bubble {
+      display: inline-flex;
+    }
+  }
+</style>
+
+<script>
+  const feed = document.getElementById("hero-chat-feed");
+  const typing = document.getElementById("hero-typing-indicator");
+
+  if (feed && typing) {
+    const bubbles = Array.from(
+      feed.querySelectorAll<HTMLElement>(".chat-bubble[data-bubble]"),
+    );
+
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+
+    if (prefersReducedMotion) {
+      bubbles.forEach((b) => b.classList.add("is-visible"));
+      typing.classList.add("is-visible");
+    } else {
+      let timers: number[] = [];
+
+      const clearTimers = () => {
+        timers.forEach((id) => window.clearTimeout(id));
+        timers = [];
+      };
+
+      const schedule = (fn: () => void, delayMs: number) => {
+        timers.push(window.setTimeout(fn, delayMs));
+      };
+
+      const runChatLoop = () => {
+        clearTimers();
+
+        // Reset state
+        feed.classList.remove("is-resetting");
+        bubbles.forEach((b) => b.classList.remove("is-visible"));
+        typing.classList.remove("is-visible");
+
+        // 1. Typing indicator appears first (slot 1)
+        schedule(() => {
+          typing.classList.add("is-visible");
+        }, 250);
+
+        // 2. Bubble 1 pops up, replacing typing indicator
+        schedule(() => {
+          typing.classList.remove("is-visible");
+          bubbles[0]?.classList.add("is-visible");
+        }, 1650);
+
+        // 3. Bubble 2 (customer reply) pops up
+        schedule(() => {
+          bubbles[1]?.classList.add("is-visible");
+        }, 2850);
+
+        // 4. Typing indicator appears for automated reply (slot 3)
+        schedule(() => {
+          typing.classList.add("is-visible");
+        }, 3450);
+
+        // 5. Bubble 3 pops up
+        schedule(() => {
+          typing.classList.remove("is-visible");
+          bubbles[2]?.classList.add("is-visible");
+        }, 5050);
+
+        // 6. Typing indicator appears before confirmation card (slot 4)
+        schedule(() => {
+          typing.classList.add("is-visible");
+        }, 5650);
+
+        // 7. Bubble 4 (glowing confirmation card) pops up
+        schedule(() => {
+          typing.classList.remove("is-visible");
+          bubbles[3]?.classList.add("is-visible");
+        }, 7050);
+
+        // 8. Smooth typing indicator resumes below while full flow shines
+        schedule(() => {
+          typing.classList.add("is-visible");
+        }, 7750);
+
+        // 9. Graceful fade-out to loop smoothly
+        schedule(() => {
+          feed.classList.add("is-resetting");
+        }, 10300);
+
+        // 10. Restart seamless loop
+        schedule(runChatLoop, 11000);
+      };
+
+      runChatLoop();
+    }
+  }
+</script>

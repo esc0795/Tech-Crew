@@ -1,6 +1,7 @@
 ---
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import HeroPhoneAnimation from "../components/HeroPhoneAnimation.astro";
 ---
 
 <html>
@@ -34,11 +35,7 @@ import Footer from "../components/Footer.astro";
           >
         </div>
         <div class="hero-visual">
-          <img
-            src="/Tech-Crew/tech_mockup.jpg"
-            alt="Maqueta Digital de Dashboard y Aplicación Móvil en Modo Dark con Gráficos"
-            class="hero-mockup-img"
-          />
+          <HeroPhoneAnimation />
         </div>
       </div>
     </div>
@@ -959,20 +956,6 @@ import Footer from "../components/Footer.astro";
     width: 100%;
   }
 
-  .hero-mockup-img {
-    width: 100%;
-    max-width: 400px;
-    height: auto;
-    transform: perspective(1000px) rotateY(-8deg) rotateX(6deg);
-    transition: transform 0.5s ease;
-    mix-blend-mode: screen;
-    filter: brightness(0.85) contrast(1.5);
-  }
-
-  .hero-mockup-img:hover {
-    transform: perspective(1000px) rotateY(0deg) rotateX(0deg) scale(1.03);
-  }
-
   /* Breakpoints responsivos */
   @media (max-width: 968px) {
     .hero-container {
@@ -984,15 +967,6 @@ import Footer from "../components/Footer.astro";
     .hero-content {
       align-items: center;
       text-align: center;
-    }
-
-    .hero-mockup-img {
-      transform: none;
-      max-width: 450px;
-    }
-
-    .hero-mockup-img:hover {
-      transform: scale(1.02);
     }
   }
 
