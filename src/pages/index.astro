@@ -2,17 +2,98 @@
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import HeroPhoneAnimation from "../components/HeroPhoneAnimation.astro";
+
+const siteTitle =
+  "Tech Crew CR | Desarrollo Web, Tiendas con WhatsApp y Automatización";
+const siteDescription =
+  "Impulsamos negocios y emprendedores en Costa Rica con sitios web modernos, tiendas con cierre automatizado por WhatsApp, menús QR, landing pages SEO y software de gestión a medida.";
+const siteOrigin = Astro.site?.origin ?? "https://esc0795.github.io";
+const canonicalUrl = `${siteOrigin}/Tech-Crew/`;
+const ogImageUrl = `${siteOrigin}/Tech-Crew/og-preview.png`;
+const logoUrl = `${siteOrigin}/Tech-Crew/tc.png`;
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  name: "Tech Crew",
+  url: canonicalUrl,
+  logo: logoUrl,
+  image: ogImageUrl,
+  description: siteDescription,
+  email: "techcrewcr@gmail.com",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Alajuela",
+    addressCountry: "CR",
+  },
+  areaServed: {
+    "@type": "Country",
+    name: "Costa Rica",
+  },
+  serviceType: [
+    "Desarrollo Web",
+    "Tiendas en Línea con Cierre en WhatsApp",
+    "Landing Pages y Posicionamiento SEO",
+    "Menús Web QR para Restaurantes",
+    "Software de Ventas y Gestión de Negocio",
+    "Marketing Digital por Correo y Redes Sociales",
+  ],
+};
 ---
 
-<html>
+<!doctype html>
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <title>Tech Crew - CR</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{siteTitle}</title>
+    <meta name="description" content={siteDescription} />
+    <meta
+      name="keywords"
+      content="desarrollo web Costa Rica, tiendas online WhatsApp, ventas automatizadas WhatsApp, landing pages SEO, menús QR restaurantes, software a medida Alajuela, digitalización de negocios, Tech Crew"
+    />
+    <meta name="author" content="Tech Crew" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <!-- Open Graph / WhatsApp / Facebook / LinkedIn -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CR" />
+    <meta property="og:site_name" content="Tech Crew" />
+    <meta property="og:title" content={siteTitle} />
+    <meta property="og:description" content={siteDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Tech Crew Costa Rica — Soluciones Digitales, WhatsApp Commerce, Landing Pages SEO y Software a Medida"
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={siteTitle} />
+    <meta name="twitter:description" content={siteDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <meta
+      name="twitter:image:alt"
+      content="Tech Crew Costa Rica — Soluciones Digitales, WhatsApp Commerce, Landing Pages SEO y Software a Medida"
+    />
+
     <link rel="icon" type="image/png" href="/Tech-Crew/tc.png" />
     <link rel="shortcut icon" type="image/png" href="/Tech-Crew/tc.png" />
     <link rel="apple-touch-icon" href="/Tech-Crew/tc.png" />
     <link rel="stylesheet" href="/Tech-Crew/global.css" />
+
+    <!-- Datos estructurados JSON-LD -->
+    <script
+      is:inline
+      type="application/ld+json"
+      set:html={JSON.stringify(structuredData)}
+    />
   </head>
 
   <body>
@@ -20,25 +101,26 @@ import HeroPhoneAnimation from "../components/HeroPhoneAnimation.astro";
     <!-- FONDO GLOBAL ANIMADO -->
     <canvas id="global-canvas"></canvas>
 
-    <!-- HERO PRINCIPAL -->
-    <div class="hero-section">
-      <div class="hero-container">
-        <div class="hero-content">
-          <h3>Llevamos tu Negocio al Mundo Digital</h3>
-          <p class="hero-subtitle">
-            Sitios web r&aacute;pidos, modernos y listos para vender,
-            dise&ntilde;ados para captar clientes y potenciar tus conversiones
-            de forma automatizada.
-          </p>
-          <a href="#soluciones" id="cta-button" class="cta-button"
-            >Conocer m&aacute;s</a
-          >
+    <main>
+      <!-- HERO PRINCIPAL -->
+      <section class="hero-section">
+        <div class="hero-container">
+          <div class="hero-content">
+            <h1>Llevamos tu Negocio al Mundo Digital</h1>
+            <p class="hero-subtitle">
+              Sitios web r&aacute;pidos, modernos y listos para vender,
+              dise&ntilde;ados para captar clientes y potenciar tus conversiones
+              de forma automatizada.
+            </p>
+            <a href="#soluciones" id="cta-button" class="cta-button"
+              >Conocer m&aacute;s</a
+            >
+          </div>
+          <div class="hero-visual">
+            <HeroPhoneAnimation />
+          </div>
         </div>
-        <div class="hero-visual">
-          <HeroPhoneAnimation />
-        </div>
-      </div>
-    </div>
+      </section>
 
     <!-- SECCIÓN DE IMPACTO, ESTADÍSTICAS Y CASOS DE ÉXITO -->
     <section class="stats-section" id="catalogo">
@@ -60,7 +142,7 @@ import HeroPhoneAnimation from "../components/HeroPhoneAnimation.astro";
             <h4>Ventas Automatizadas por WhatsApp</h4>
             <p>
               Elimina la fricci&oacute;n de responder manualmente cada mensaje
-              sobre tallas, disponibilidad y precios. Conectamos una tienda web
+              sobre productos, disponibilidad y precios. Conectamos una tienda web
               donde el cliente elige y env&iacute;a el pedido listo para pagar
               directo a tu WhatsApp.
             </p>
@@ -68,7 +150,7 @@ import HeroPhoneAnimation from "../components/HeroPhoneAnimation.astro";
               <div class="feature-item">
                 <span class="check-icon">&#10003;</span>
                 <span
-                  >Filtro autom&aacute;tico de tallas, stock y cat&aacute;logo</span
+                  >Filtro autom&aacute;tico de productos, stock y cat&aacute;logo</span
                 >
               </div>
               <div class="feature-item">
@@ -504,7 +586,7 @@ import HeroPhoneAnimation from "../components/HeroPhoneAnimation.astro";
               <p>
                 Desarrollo de sitios web corporativos y tiendas en l&iacute;nea
                 con cat&aacute;logos interactivos. Automatizamos el proceso
-                inicial de venta: el cliente explora, filtra tallas, colores o
+                inicial de venta: el cliente explora, filtra productos, opciones o
                 disponibilidad y env&iacute;a el pedido listo para pagar
                 directamente a tu WhatsApp, ahorr&aacute;ndote horas de
                 respuesta manual.
@@ -514,7 +596,7 @@ import HeroPhoneAnimation from "../components/HeroPhoneAnimation.astro";
                   <span class="bullet-check">&#10003;</span>
                   <span
                     >Cat&aacute;logos con selecci&oacute;n y filtrado
-                    autom&aacute;tico de producto</span
+                    autom&aacute;tico de productos</span
                   >
                 </div>
                 <div class="solution-bullet">
@@ -680,6 +762,7 @@ import HeroPhoneAnimation from "../components/HeroPhoneAnimation.astro";
         </div>
       </div>
     </section>
+    </main>
 
     <!-- Modal de Contacto -->
     <div id="contact-modal" class="modal-overlay">
@@ -927,7 +1010,7 @@ import HeroPhoneAnimation from "../components/HeroPhoneAnimation.astro";
     text-align: left;
   }
 
-  .hero-content h3 {
+  .hero-content h1 {
     font-size: clamp(2.2rem, 4.5vw, 3.8rem);
     font-weight: 900;
     line-height: 1.15;
@@ -1996,7 +2079,7 @@ import HeroPhoneAnimation from "../components/HeroPhoneAnimation.astro";
       padding: 9.5rem 1rem 3rem 1rem;
     }
 
-    .hero-content h3 {
+    .hero-content h1 {
       font-size: 1.85rem;
       line-height: 1.25;
     }
